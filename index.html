@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strateqic | SEO &amp; Digital Marketing Agency</title>
+  <meta name="description" content="Strateqic is an SEO and digital marketing agency helping businesses across the U.S. earn rankings, traffic and leads through technical SEO, content, local search and paid media.">
+  <link rel="canonical" href="https://strateqic.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Strateqic">
+  <meta property="og:title" content="Strateqic | SEO &amp; Digital Marketing Agency">
+  <meta property="og:description" content="SEO and digital marketing built to compound. Technical SEO, content, local search and paid media for businesses nationwide.">
+  <meta property="og:url" content="https://strateqic.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Schema: Organization + WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://strateqic.com/#organization",
+        "name": "Strateqic",
+        "url": "https://strateqic.com/",
+        "description": "Strateqic is an SEO and digital marketing agency serving businesses across the United States.",
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "knowsAbout": ["Search Engine Optimization", "Digital Marketing", "Technical SEO", "Local SEO", "Content Marketing", "Pay-Per-Click Advertising", "Link Building"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Charleston",
+          "addressRegion": "SC",
+          "addressCountry": "US"
+        },
+        "email": "hello@strateqic.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://strateqic.com/#website",
+        "url": "https://strateqic.com/",
+        "name": "Strateqic",
+        "publisher": { "@id": "https://strateqic.com/#organization" }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --sq-ink: #0b1020;
+      --sq-ink-2: #121a33;
+      --sq-line: rgba(255,255,255,.09);
+      --sq-text: #c9d1e6;
+      --sq-muted: #8c97b5;
+      --sq-accent: #3dfcb4;
+      --sq-accent-2: #6f7dff;
+      --sq-paper: #f5f6fa;
+    }
+    body { font-family: 'Inter', sans-serif; color: #1b2236; background: #fff; }
+    h1, h2, h3, h4, .brand, .display-num { font-family: 'Space Grotesk', sans-serif; letter-spacing: -.02em; }
+    a { color: var(--sq-accent-2); }
+
+    /* Nav */
+    .sq-nav { background: rgba(11,16,32,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--sq-line); }
+    .sq-nav .nav-link { color: var(--sq-text); font-weight: 500; }
+    .sq-nav .nav-link:hover { color: #fff; }
+    .brand { color: #fff; font-weight: 700; font-size: 1.45rem; text-decoration: none; }
+    .brand span { color: var(--sq-accent); }
+    .btn-sq { background: var(--sq-accent); color: var(--sq-ink); font-weight: 600; border: 0; border-radius: 10px; padding: .7rem 1.3rem; }
+    .btn-sq:hover { background: #fff; color: var(--sq-ink); }
+    .btn-sq-outline { border: 1px solid var(--sq-line); color: #fff; border-radius: 10px; padding: .7rem 1.3rem; font-weight: 500; }
+    .btn-sq-outline:hover { border-color: var(--sq-accent); color: var(--sq-accent); }
+
+    /* Hero */
+    .hero { background: radial-gradient(1000px 500px at 85% -10%, rgba(111,125,255,.35), transparent 60%),
+                        radial-gradient(700px 400px at 0% 110%, rgba(61,252,180,.15), transparent 60%), var(--sq-ink);
+            color: var(--sq-text); padding: 9rem 0 6rem; }
+    .hero h1 { color: #fff; font-size: clamp(2.4rem, 5.5vw, 4.3rem); font-weight: 700; line-height: 1.05; }
+    .hero h1 em { font-style: normal; color: var(--sq-accent); }
+    .hero .lead { font-size: 1.15rem; max-width: 620px; color: var(--sq-text); }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--sq-accent); }
+    .hero-panel { background: rgba(255,255,255,.04); border: 1px solid var(--sq-line); border-radius: 18px; padding: 1.75rem; }
+    .hero-panel .row-item { display: flex; justify-content: space-between; align-items: center; padding: .85rem 0; border-bottom: 1px solid var(--sq-line); }
+    .hero-panel .row-item:last-child { border-bottom: 0; }
+    .hero-panel a { color: #fff; text-decoration: none; font-weight: 500; }
+    .hero-panel a:hover { color: var(--sq-accent); }
+    .hero-panel small { color: var(--sq-muted); }
+
+    /* Sections */
+    section { padding: 5.5rem 0; }
+    .section-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 700; }
+    .section-head p { color: #56607a; max-width: 680px; }
+    .bg-paper { background: var(--sq-paper); }
+
+    .toc-card { background: #fff; border: 1px solid #e4e7f0; border-radius: 16px; padding: 1.6rem; height: 100%;
+                transition: transform .2s, box-shadow .2s, border-color .2s; text-decoration: none; color: inherit; display: block; }
+    .toc-card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(11,16,32,.08); border-color: var(--sq-accent-2); color: inherit; }
+    .toc-card .icon { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem;
+                      background: rgba(111,125,255,.1); color: var(--sq-accent-2); margin-bottom: 1rem; }
+    .toc-card h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: .5rem; }
+    .toc-card p { color: #56607a; font-size: .95rem; margin-bottom: .75rem; }
+    .toc-card .go { font-weight: 600; font-size: .9rem; color: var(--sq-accent-2); }
+
+    .loc-link { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.2rem; border: 1px solid #e4e7f0;
+                border-radius: 12px; text-decoration: none; color: #1b2236; font-weight: 500; background: #fff; }
+    .loc-link:hover { border-color: var(--sq-accent-2); color: var(--sq-accent-2); }
+
+    .dark { background: var(--sq-ink); color: var(--sq-text); }
+    .dark h2, .dark h3 { color: #fff; }
+    .dark .section-head p { color: var(--sq-muted); }
+    .step { border-top: 1px solid var(--sq-line); padding-top: 1.4rem; height: 100%; }
+    .step .display-num { color: var(--sq-accent); font-size: 1rem; font-weight: 600; }
+    .step h3 { font-size: 1.25rem; margin: .6rem 0; }
+    .step p { color: var(--sq-muted); }
+
+    .insight { border-bottom: 1px solid #e4e7f0; padding: 1.4rem 0; }
+    .insight a { text-decoration: none; color: #1b2236; }
+    .insight a:hover h3 { color: var(--sq-accent-2); }
+    .insight h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: .35rem; transition: color .2s; }
+    .insight p { color: #56607a; margin: 0; }
+    .tag { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+           color: var(--sq-accent-2); margin-bottom: .4rem; }
+
+    .prose p { color: #3b4460; font-size: 1.05rem; line-height: 1.75; }
+
+    .cta { background: linear-gradient(120deg, var(--sq-accent-2), #4b56d6); color: #fff; border-radius: 22px; padding: 3.5rem; }
+    .cta h2 { color: #fff; font-weight: 700; }
+    .cta p { color: rgba(255,255,255,.85); }
+
+    footer { background: var(--sq-ink); color: var(--sq-muted); padding: 4rem 0 2rem; font-size: .93rem; }
+    footer h4 { color: #fff; font-size: .95rem; font-weight: 600; margin-bottom: 1rem; }
+    footer a { color: var(--sq-text); text-decoration: none; }
+    footer a:hover { color: var(--sq-accent); }
+    footer ul { list-style: none; padding: 0; }
+    footer li { margin-bottom: .5rem; }
+    .foot-bottom { border-top: 1px solid var(--sq-line); margin-top: 3rem; padding-top: 1.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar navbar-expand-lg fixed-top sq-nav py-3" data-bs-theme="dark">
+  <div class="container">
+    <a class="brand" href="/">strateq<span>i</span>c</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sqNav" aria-controls="sqNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="sqNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="/services/">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="/locations/">Locations</a></li>
+        <li class="nav-item"><a class="nav-link" href="/insights/">Insights</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-sq" href="#contact">Get a Strategy Call</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="eyebrow mb-3">SEO &amp; Digital Marketing Agency</div>
+        <h1>Search and marketing strategy built to <em>compound</em>.</h1>
+        <p class="lead mt-4">Strateqic plans and executes SEO and digital marketing for businesses across the U.S. We focus on the work that keeps paying off: technical foundations, content that earns links, and local visibility that turns searches into calls.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-sq" href="#contact">Book a Strategy Call</a>
+          <a class="btn btn-sq-outline" href="/services/">Explore Services</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-panel">
+          <div class="eyebrow mb-2" style="color:var(--sq-muted)">Start Here</div>
+          <div class="row-item"><a href="/services/seo/">SEO Services</a><small>Rank &amp; grow</small></div>
+          <div class="row-item"><a href="/services/digital-marketing/">Digital Marketing</a><small>Full-funnel</small></div>
+          <div class="row-item"><a href="/services/local-seo/">Local SEO</a><small>Maps &amp; GBP</small></div>
+          <div class="row-item"><a href="/locations/">Locations We Serve</a><small>Nationwide</small></div>
+          <div class="row-item"><a href="/insights/">Insights &amp; Research</a><small>Guides</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== SERVICES (TOC) ===== -->
+<section id="services">
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Services</div>
+      <h2>SEO and Digital Marketing Services</h2>
+      <p>Every engagement is built around one goal: more qualified traffic and more revenue from search. Pick a service to see how we approach it.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/seo/">
+          <div class="icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <h3>SEO</h3>
+          <p>Keyword strategy, on-page optimization and authority building to grow organic rankings and traffic.</p>
+          <span class="go">View SEO services →</span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/technical-seo/">
+          <div class="icon"><i class="bi bi-cpu"></i></div>
+          <h3>Technical SEO</h3>
+          <p>Crawlability, site speed, indexation, schema and site architecture fixed at the source.</p>
+          <span class="go">View technical SEO →</span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/local-seo/">
+          <div class="icon"><i class="bi bi-geo-alt"></i></div>
+          <h3>Local SEO</h3>
+          <p>Google Business Profile, citations and location pages that win the map pack in every market you serve.</p>
+          <span class="go">View local SEO →</span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/content-marketing/">
+          <div class="icon"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>Content Marketing</h3>
+          <p>Research-led articles, guides and landing pages written to rank and convert.</p>
+          <span class="go">View content marketing →</span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/link-building/">
+          <div class="icon"><i class="bi bi-link-45deg"></i></div>
+          <h3>Link Building</h3>
+          <p>Editorial links and digital PR that build real authority in your niche.</p>
+          <span class="go">View link building →</span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a class="toc-card" href="/services/digital-marketing/">
+          <div class="icon"><i class="bi bi-megaphone"></i></div>
+          <h3>Digital Marketing &amp; PPC</h3>
+          <p>Google Ads, paid social and analytics working alongside SEO for faster, measurable growth.</p>
+          <span class="go">View digital marketing →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / BRAND ===== -->
+<section id="about" class="bg-paper">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5">
+        <div class="section-head">
+          <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">About Strateqic</div>
+          <h2>Strategy First, Tactics Second</h2>
+        </div>
+      </div>
+      <div class="col-lg-7 prose">
+        <p>Most marketing fails because it starts with tactics. A few blog posts, a round of ads, a new plugin. Strateqic starts with how your customers actually search, what your competitors already own, and where the gaps are. Then we build the plan and do the work.</p>
+        <p>Our team handles SEO and digital marketing end to end: site builds and technical audits, content production, local search, link acquisition and paid campaigns. Because it all sits under one roof, every piece supports the others instead of competing for budget.</p>
+        <p>We work with service businesses, local brands and multi-location companies across the country. Whether you need to rank in one city or fifty, the playbook is the same: solid foundations, useful content and authority that keeps building month after month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="dark">
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2">How We Work</div>
+      <h2>A Four-Step Growth Process</h2>
+      <p>The same framework drives every SEO and digital marketing engagement, from a single-location business to a national brand.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="step">
+          <div class="display-num">01</div>
+          <h3>Audit</h3>
+          <p>Technical crawl, content inventory, backlink profile and competitor gap analysis.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step">
+          <div class="display-num">02</div>
+          <h3>Strategy</h3>
+          <p>Keyword mapping, site architecture and a prioritized roadmap tied to revenue.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step">
+          <div class="display-num">03</div>
+          <h3>Execution</h3>
+          <p>Fixes, content, links and campaigns shipped on a steady monthly cadence.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step">
+          <div class="display-num">04</div>
+          <h3>Measure</h3>
+          <p>Rankings, traffic, leads and revenue reported clearly so you know what is working.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATIONS (TOC) ===== -->
+<section id="locations">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5">
+        <div class="section-head">
+          <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Locations</div>
+          <h2>Serving Businesses Nationwide</h2>
+          <p>Strateqic works with clients in markets across the United States. Each location page covers the local search landscape and how we help businesses compete there.</p>
+          <a class="btn btn-sq mt-2" href="/locations/">View All Locations</a>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <!-- Add a link here each time a new city page goes live in /locations/ -->
+        <div class="row g-3">
+          <div class="col-sm-6"><a class="loc-link" href="/locations/charleston-sc/">Charleston, SC <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-sm-6"><a class="loc-link" href="/locations/charlotte-nc/">Charlotte, NC <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-sm-6"><a class="loc-link" href="/locations/atlanta-ga/">Atlanta, GA <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-sm-6"><a class="loc-link" href="/locations/nashville-tn/">Nashville, TN <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-sm-6"><a class="loc-link" href="/locations/raleigh-nc/">Raleigh, NC <i class="bi bi-arrow-right"></i></a></div>
+          <div class="col-sm-6"><a class="loc-link" href="/locations/jacksonville-fl/">Jacksonville, FL <i class="bi bi-arrow-right"></i></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSIGHTS (TOC) ===== -->
+<section id="insights" class="bg-paper">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="section-head">
+          <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Insights</div>
+          <h2>Research and Guides</h2>
+          <p>Original data, field notes and practical breakdowns from the work we do every day.</p>
+          <a class="btn btn-sq mt-2" href="/insights/">All Insights</a>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <!-- Swap these for real info-gain pages as they are published in /insights/ -->
+        <div class="insight">
+          <a href="/insights/seo-pricing/">
+            <span class="tag">Pricing</span>
+            <h3>What SEO Actually Costs in 2026</h3>
+            <p>Retainer, project and hourly pricing broken down by business size and competition level.</p>
+          </a>
+        </div>
+        <div class="insight">
+          <a href="/insights/seo-vs-ppc/">
+            <span class="tag">Strategy</span>
+            <h3>SEO vs. PPC: Where to Put the First Dollar</h3>
+            <p>A side-by-side look at cost per lead, time to results and long-term value.</p>
+          </a>
+        </div>
+        <div class="insight">
+          <a href="/insights/local-seo-ranking-factors/">
+            <span class="tag">Local SEO</span>
+            <h3>Local Ranking Factors We Track Across Every Market</h3>
+            <p>The signals that moved map pack rankings most for our clients this year.</p>
+          </a>
+        </div>
+        <div class="insight">
+          <a href="/insights/ai-search-visibility/">
+            <span class="tag">AI Search</span>
+            <h3>Getting Cited in AI Overviews and Answer Engines</h3>
+            <p>How content structure and entity signals affect visibility in AI-driven search results.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="cta">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2 class="mb-3">Get a Clear SEO and Marketing Plan</h2>
+          <p class="mb-0">Book a free strategy call. We will review your site, your competitors and your current rankings, then show you exactly where the growth is.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-sq btn-lg" href="mailto:hello@strateqic.com">Book a Strategy Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand d-inline-block mb-3" href="/">strateq<span>i</span>c</a>
+        <p>SEO and digital marketing for businesses across the United States.</p>
+        <p class="mb-0">Headquartered in Charleston, SC<br><a href="mailto:hello@strateqic.com">hello@strateqic.com</a></p>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services/seo/">SEO</a></li>
+          <li><a href="/services/technical-seo/">Technical SEO</a></li>
+          <li><a href="/services/local-seo/">Local SEO</a></li>
+          <li><a href="/services/content-marketing/">Content Marketing</a></li>
+          <li><a href="/services/link-building/">Link Building</a></li>
+          <li><a href="/services/digital-marketing/">Digital Marketing</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Locations</h4>
+        <ul>
+          <li><a href="/locations/">All Locations</a></li>
+          <li><a href="/locations/charleston-sc/">Charleston, SC</a></li>
+          <li><a href="/locations/charlotte-nc/">Charlotte, NC</a></li>
+          <li><a href="/locations/atlanta-ga/">Atlanta, GA</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span id="yr">2026</span> Strateqic. All rights reserved.</span>
+      <span><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
