@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Marketing Consulting Services | Strateqic</title>
+  <meta name="description" content="Online marketing consulting from Strateqic: strategy, content, local visibility, website foundations, digital PR, SEO and paid media for businesses across the U.S.">
+  <link rel="canonical" href="https://strateqic.com/services/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Strateqic">
+  <meta property="og:title" content="Online Marketing Consulting Services | Strateqic">
+  <meta property="og:description" content="Strategy-first online marketing consulting for service businesses, local brands and multi-location companies.">
+  <meta property="og:url" content="https://strateqic.com/services/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Schema: Service + OfferCatalog + Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://strateqic.com/services/#service",
+        "name": "Online Marketing Consulting",
+        "serviceType": "Marketing Consulting",
+        "url": "https://strateqic.com/services/",
+        "provider": { "@id": "https://strateqic.com/#organization" },
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "description": "Strategy-first online marketing consulting covering planning, content, local visibility, website foundations, digital PR, SEO and paid media.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Marketing Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Content Marketing", "url": "https://strateqic.com/services/content-marketing/" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local Marketing", "url": "https://strateqic.com/services/local-seo/" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO", "url": "https://strateqic.com/services/seo/" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Foundations", "url": "https://strateqic.com/services/technical-seo/" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital PR", "url": "https://strateqic.com/services/link-building/" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Paid Media & Analytics", "url": "https://strateqic.com/services/digital-marketing/" } }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://strateqic.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://strateqic.com/services/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  
+<style>
+    :root {
+      --sq-ink: #0b1020;
+      --sq-ink-2: #121a33;
+      --sq-line: rgba(255,255,255,.09);
+      --sq-text: #c9d1e6;
+      --sq-muted: #8c97b5;
+      --sq-accent: #3dfcb4;
+      --sq-accent-2: #6f7dff;
+      --sq-paper: #f5f6fa;
+    }
+    html { scroll-padding-top: 100px; }
+    body { font-family: 'Inter', sans-serif; color: #1b2236; background: #fff; }
+    h1, h2, h3, h4, .brand { font-family: 'Space Grotesk', sans-serif; letter-spacing: -.02em; }
+    a { color: var(--sq-accent-2); }
+
+    /* Nav */
+    .sq-nav { background: rgba(11,16,32,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--sq-line); }
+    .sq-nav .nav-link { color: var(--sq-text); font-weight: 500; }
+    .sq-nav .nav-link:hover { color: #fff; }
+    .brand { color: #fff; font-weight: 700; font-size: 1.45rem; text-decoration: none; }
+    .brand span { color: var(--sq-accent); }
+    .btn-sq { background: var(--sq-accent); color: var(--sq-ink); font-weight: 600; border: 0; border-radius: 10px; padding: .7rem 1.3rem; }
+    .btn-sq:hover { background: #fff; color: var(--sq-ink); }
+
+    /* Page hero */
+    .page-hero { background: radial-gradient(900px 420px at 85% -20%, rgba(111,125,255,.32), transparent 60%),
+                             radial-gradient(600px 320px at 0% 120%, rgba(61,252,180,.12), transparent 60%), var(--sq-ink);
+                 color: var(--sq-text); padding: 8.5rem 0 4rem; }
+    .page-hero h1 { color: #fff; font-size: clamp(2.2rem, 4.5vw, 3.4rem); font-weight: 700; line-height: 1.08; }
+    .page-hero .lead { max-width: 640px; color: var(--sq-text); font-size: 1.1rem; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--sq-accent); }
+    .crumbs { font-size: .88rem; color: var(--sq-muted); }
+    .crumbs a { color: var(--sq-text); text-decoration: none; }
+    .crumbs a:hover { color: var(--sq-accent); }
+    .meta-pill { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--sq-line); border-radius: 999px;
+                 padding: .4rem .9rem; font-size: .85rem; color: var(--sq-text); background: rgba(255,255,255,.04); }
+
+    /* Policy body */
+    .policy { padding: 4.5rem 0 5.5rem; }
+    .toc { position: sticky; top: 100px; background: var(--sq-paper); border: 1px solid #e4e7f0; border-radius: 16px; padding: 1.4rem; }
+    .toc h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: #56607a; margin-bottom: .9rem; font-family: 'Inter', sans-serif; font-weight: 600; }
+    .toc ol { padding-left: 1.1rem; margin: 0; font-size: .92rem; }
+    .toc li { margin-bottom: .45rem; color: #8c97b5; }
+    .toc a { color: #3b4460; text-decoration: none; }
+    .toc a:hover { color: var(--sq-accent-2); }
+
+    .prose h2 { font-size: 1.5rem; font-weight: 700; margin: 2.8rem 0 1rem; padding-top: .4rem; }
+    .prose h2:first-child { margin-top: 0; }
+    .prose h3 { font-size: 1.1rem; font-weight: 600; margin: 1.6rem 0 .6rem; }
+    .prose p, .prose li { color: #3b4460; font-size: 1.02rem; line-height: 1.75; }
+    .prose ul { padding-left: 1.2rem; }
+    .prose li { margin-bottom: .4rem; }
+    .prose strong { color: #1b2236; }
+
+    .note { background: var(--sq-paper); border-left: 3px solid var(--sq-accent-2); border-radius: 0 12px 12px 0; padding: 1.1rem 1.3rem; margin: 1.5rem 0; }
+    .note p { margin: 0; font-size: .98rem; }
+
+    .contact-card { background: var(--sq-ink); color: var(--sq-text); border-radius: 18px; padding: 2rem; margin-top: 1.5rem; }
+    .contact-card h3 { color: #fff; margin-top: 0; }
+    .contact-card p { color: var(--sq-text); margin-bottom: .35rem; }
+    .contact-card a { color: var(--sq-accent); text-decoration: none; }
+
+    /* Footer */
+    footer { background: var(--sq-ink); color: var(--sq-muted); padding: 4rem 0 2rem; font-size: .93rem; }
+    footer h4 { color: #fff; font-size: .95rem; font-weight: 600; margin-bottom: 1rem; }
+    footer a { color: var(--sq-text); text-decoration: none; }
+    footer a:hover { color: var(--sq-accent); }
+    footer ul { list-style: none; padding: 0; }
+    footer li { margin-bottom: .5rem; }
+    .foot-bottom { border-top: 1px solid var(--sq-line); margin-top: 3rem; padding-top: 1.5rem; }
+  </style>
+  <style>
+    section { padding: 5.5rem 0; }
+    .section-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 700; }
+    .section-head p { color: #56607a; max-width: 680px; }
+    .bg-paper { background: var(--sq-paper); }
+    .btn-sq-outline { border: 1px solid var(--sq-line); color: #fff; border-radius: 10px; padding: .7rem 1.3rem; font-weight: 500; }
+    .btn-sq-outline:hover { border-color: var(--sq-accent); color: var(--sq-accent); }
+    .page-hero .stat { border-left: 2px solid var(--sq-accent); padding-left: 1rem; }
+    .page-hero .stat strong { display: block; color: #fff; font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; }
+    .page-hero .stat span { color: var(--sq-muted); font-size: .9rem; }
+
+    .svc { background: #fff; border: 1px solid #e4e7f0; border-radius: 18px; padding: 2rem; height: 100%; display: flex; flex-direction: column;
+           transition: transform .2s, box-shadow .2s, border-color .2s; }
+    .svc:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(11,16,32,.08); border-color: var(--sq-accent-2); }
+    .svc .icon { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; font-size: 1.35rem;
+                 background: rgba(111,125,255,.1); color: var(--sq-accent-2); margin-bottom: 1.1rem; }
+    .svc h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: .6rem; }
+    .svc p { color: #56607a; font-size: .97rem; }
+    .svc ul { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .93rem; color: #3b4460; }
+    .svc li { padding: .35rem 0 .35rem 1.5rem; position: relative; border-top: 1px dashed #e4e7f0; }
+    .svc li::before { content: "\F26E"; font-family: 'bootstrap-icons'; position: absolute; left: 0; color: var(--sq-accent-2); }
+    .svc .go { margin-top: auto; font-weight: 600; font-size: .92rem; color: var(--sq-accent-2); text-decoration: none; }
+    .svc .go:hover { color: #4b56d6; }
+
+    .model { border: 1px solid #e4e7f0; border-radius: 18px; padding: 2rem; height: 100%; background: #fff; }
+    .model.featured { border-color: var(--sq-accent-2); box-shadow: 0 14px 34px rgba(111,125,255,.12); }
+    .model .label { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--sq-accent-2); }
+    .model h3 { font-size: 1.35rem; font-weight: 700; margin: .5rem 0 .75rem; }
+    .model p { color: #56607a; }
+    .model .fit { font-size: .9rem; color: #3b4460; border-top: 1px solid #e4e7f0; padding-top: 1rem; margin: 0; }
+
+    .dark { background: var(--sq-ink); color: var(--sq-text); }
+    .dark h2, .dark h3 { color: #fff; }
+    .dark .section-head p { color: var(--sq-muted); }
+    .step { border-top: 1px solid var(--sq-line); padding-top: 1.4rem; height: 100%; }
+    .step .num { color: var(--sq-accent); font-family: 'Space Grotesk', sans-serif; font-weight: 600; }
+    .step h3 { font-size: 1.2rem; margin: .6rem 0; }
+    .step p { color: var(--sq-muted); margin: 0; }
+
+    .who { display: flex; gap: 1rem; align-items: flex-start; }
+    .who i { font-size: 1.4rem; color: var(--sq-accent-2); }
+    .who h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: .3rem; }
+    .who p { color: #56607a; margin: 0; font-size: .96rem; }
+
+    .prose p { color: #3b4460; font-size: 1.05rem; line-height: 1.75; }
+
+    .cta { background: linear-gradient(120deg, var(--sq-accent-2), #4b56d6); color: #fff; border-radius: 22px; padding: 3.5rem; }
+    .cta h2 { color: #fff; font-weight: 700; }
+    .cta p { color: rgba(255,255,255,.85); }
+    .cta .phone { color: #fff; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar navbar-expand-lg fixed-top sq-nav py-3" data-bs-theme="dark">
+  <div class="container">
+    <a class="brand" href="/">strateq<span>i</span>c</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sqNav" aria-controls="sqNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="sqNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/services/">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="/locations/">Locations</a></li>
+        <li class="nav-item"><a class="nav-link" href="/insights/">Insights</a></li>
+        <li class="nav-item"><a class="nav-link" href="/#about">About</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-sq" href="#contact">Get a Strategy Call</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="page-hero">
+  <div class="container">
+    <nav class="crumbs mb-3" aria-label="breadcrumb"><a href="/">Home</a> <i class="bi bi-chevron-right mx-1" style="font-size:.7rem"></i> Services</nav>
+    <div class="row align-items-end g-5">
+      <div class="col-lg-7">
+        <div class="eyebrow mb-3">Online Marketing Consulting</div>
+        <h1>Online marketing consulting that starts with the plan</h1>
+        <p class="lead mt-3">Strateqic helps businesses figure out where their customers come from, what to fix first and which channels deserve the budget. Then we help you do the work, or do it for you.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a class="btn btn-sq" href="#contact">Book a Strategy Call</a>
+          <a class="btn btn-sq-outline" href="#services-list">See All Services</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="row g-4">
+          <div class="col-6"><div class="stat"><strong>Strategy first</strong><span>Every engagement starts with an audit</span></div></div>
+          <div class="col-6"><div class="stat"><strong>One team</strong><span>Content, local, site and paid under one roof</span></div></div>
+          <div class="col-6"><div class="stat"><strong>Nationwide</strong><span>Clients across the U.S.</span></div></div>
+          <div class="col-6"><div class="stat"><strong>Clear reporting</strong><span>Leads and revenue, not vanity metrics</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== INTRO ===== -->
+<section class="bg-paper">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="section-head">
+          <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">The Approach</div>
+          <h2>A consultant who also does the work</h2>
+        </div>
+      </div>
+      <div class="col-lg-7 prose">
+        <p>Most businesses don't need more marketing tactics. They need someone to look at the whole picture and tell them what matters. That means how people search for and choose a business like yours, what your competitors already own, and where your website and listings are losing customers.</p>
+        <p>Strateqic gives you that plan, ranked by impact. From there you choose how involved we are: hand the roadmap to your team, work alongside us month to month, or have us run the whole thing. Either way, every service connects back to the same goal of more qualified customers and more revenue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services-list">
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Services</div>
+      <h2>What our marketing consulting covers</h2>
+      <p>Each service works on its own, but the strongest results come when they support each other. Pick one to see how we approach it.</p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-compass"></i></div>
+          <h3>Marketing Strategy</h3>
+          <p>A clear, prioritized marketing plan built from your customers, competitors and current numbers.</p>
+          <ul>
+            <li>Marketing and competitor audit</li>
+            <li>Audience and offer positioning</li>
+            <li>Channel mix and budget allocation</li>
+            <li>12-month roadmap with milestones</li>
+          </ul>
+          <a class="go" href="#contact">Start with a strategy call →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>Content Marketing</h3>
+          <p>Research-led articles, guides and landing pages written to answer what customers are looking for and turn readers into leads.</p>
+          <ul>
+            <li>Content strategy and editorial calendar</li>
+            <li>Service and landing page copy</li>
+            <li>Guides, data studies and resources</li>
+            <li>Refreshes of existing pages</li>
+          </ul>
+          <a class="go" href="/services/content-marketing/">View content marketing →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-geo-alt"></i></div>
+          <h3>Local Marketing</h3>
+          <p>Stay visible on maps and in local results in every market you serve, from one location to fifty.</p>
+          <ul>
+            <li>Google Business Profile management</li>
+            <li>Citations and listing cleanup</li>
+            <li>Location pages</li>
+            <li>Review generation and response</li>
+          </ul>
+          <a class="go" href="/services/local-seo/">View local marketing →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-cpu"></i></div>
+          <h3>Website Foundations</h3>
+          <p>A fast, well-structured site with working tracking, so every campaign lands somewhere that converts.</p>
+          <ul>
+            <li>Site audits and speed fixes</li>
+            <li>Site structure and internal linking</li>
+            <li>Analytics and conversion tracking</li>
+            <li>Bootstrap and HTML site builds</li>
+          </ul>
+          <a class="go" href="/services/technical-seo/">View website foundations →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <h3>SEO</h3>
+          <p>Organic search work tied to the pages and searches that bring in paying customers.</p>
+          <ul>
+            <li>Keyword and search intent research</li>
+            <li>On-page optimization</li>
+            <li>AI search and answer engine visibility</li>
+            <li>Monthly ranking and traffic reporting</li>
+          </ul>
+          <a class="go" href="/services/seo/">View SEO →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-link-45deg"></i></div>
+          <h3>Digital PR</h3>
+          <p>Press coverage, partnerships and editorial mentions that build trust with customers and authority in your niche.</p>
+          <ul>
+            <li>Story angles and press outreach</li>
+            <li>Local and industry partnerships</li>
+            <li>Data-driven campaigns</li>
+            <li>Brand mention tracking</li>
+          </ul>
+          <a class="go" href="/services/link-building/">View digital PR →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-megaphone"></i></div>
+          <h3>Paid Media &amp; Analytics</h3>
+          <p>Google Ads and paid social campaigns for faster growth, with reporting that shows cost per lead and return.</p>
+          <ul>
+            <li>Google Ads and Local Services Ads</li>
+            <li>Meta and paid social campaigns</li>
+            <li>Landing page testing</li>
+            <li>Dashboards and lead tracking</li>
+          </ul>
+          <a class="go" href="/services/digital-marketing/">View paid media →</a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="svc">
+          <div class="icon"><i class="bi bi-people"></i></div>
+          <h3>Team Training &amp; Advisory</h3>
+          <p>Ongoing guidance for in-house teams that want an outside expert to set direction and review the work.</p>
+          <ul>
+            <li>Monthly advisory calls</li>
+            <li>Process and workflow setup</li>
+            <li>Vendor and agency oversight</li>
+            <li>Training for staff and writers</li>
+          </ul>
+          <a class="go" href="#contact">Ask about advisory →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ENGAGEMENT MODELS ===== -->
+<section class="bg-paper">
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Ways to Work Together</div>
+      <h2>Three ways to engage</h2>
+      <p>Choose the level of involvement that fits your team, budget and timeline. You can move between them as your needs change.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="model">
+          <div class="label">Project</div>
+          <h3>Strategy Audit</h3>
+          <p>A one-time review of your website, listings, content, channels and competitors, delivered as a written roadmap and a walkthrough call.</p>
+          <p class="fit"><strong>Best for:</strong> teams that can do the work themselves and need a clear plan.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="model featured">
+          <div class="label">Retainer</div>
+          <h3>Ongoing Consulting</h3>
+          <p>Monthly strategy, priorities and reviews, with Strateqic handling selected services while your team handles the rest.</p>
+          <p class="fit"><strong>Best for:</strong> growing businesses with some in-house help that want senior direction.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="model">
+          <div class="label">Full Service</div>
+          <h3>Done-For-You Marketing</h3>
+          <p>Strateqic plans and runs your online marketing end to end, from site fixes and content to local visibility and paid campaigns.</p>
+          <p class="fit"><strong>Best for:</strong> owners and multi-location brands that want marketing off their plate.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="dark">
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2">How It Works</div>
+      <h2>From first call to monthly results</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="step"><div class="num">01</div><h3>Discovery Call</h3><p>We learn your business, goals, budget and what has or hasn't worked so far.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step"><div class="num">02</div><h3>Audit</h3><p>A full review of your site, listings, content, channels and top competitors.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step"><div class="num">03</div><h3>Roadmap</h3><p>A prioritized plan that ranks every recommendation by impact and effort.</p></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="step"><div class="num">04</div><h3>Execute and Report</h3><p>Work ships monthly, with clear reporting on traffic, leads and revenue.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHO WE WORK WITH ===== -->
+<section>
+  <div class="container">
+    <div class="section-head mb-5">
+      <div class="eyebrow mb-2" style="color:var(--sq-accent-2)">Who We Work With</div>
+      <h2>Built for businesses that sell to real customers</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="who"><i class="bi bi-tools"></i><div><h3>Service Businesses</h3><p>Home services, professional services, events and hospitality.</p></div></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="who"><i class="bi bi-shop"></i><div><h3>Local Brands</h3><p>Restaurants, cafes, retail and studios competing in their city.</p></div></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="who"><i class="bi bi-buildings"></i><div><h3>Multi-Location Companies</h3><p>Brands that need consistent visibility in every market they serve.</p></div></div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="who"><i class="bi bi-rocket-takeoff"></i><div><h3>Growing Startups</h3><p>Early teams that need a plan before they spend on channels.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section id="contact" class="pt-0">
+  <div class="container">
+    <div class="cta">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <h2 class="mb-3">Talk through your marketing with a strategist</h2>
+          <p class="mb-0">Book a free strategy call. We'll look at your site, your competitors and where you show up today, then tell you where the growth is. Prefer the phone? Call <a class="phone" href="tel:+18542402141">(854) 240-2141</a>.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a class="btn btn-sq btn-lg" href="mailto:hello@strateqic.com?subject=Strategy%20Call">Book a Strategy Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand d-inline-block mb-3" href="/">strateq<span>i</span>c</a>
+        <p>Marketing strategy and execution for businesses across the United States.</p>
+        <p class="mb-0">Headquartered in Charleston, SC<br><a href="tel:+18542402141">(854) 240-2141</a><br><a href="mailto:hello@strateqic.com">hello@strateqic.com</a></p>
+      </div>
+      <div class="col-6 col-lg-2 offset-lg-1">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services/content-marketing/">Content Marketing</a></li>
+          <li><a href="/services/local-seo/">Local Marketing</a></li>
+          <li><a href="/services/seo/">SEO</a></li>
+          <li><a href="/services/technical-seo/">Website Foundations</a></li>
+          <li><a href="/services/link-building/">Digital PR</a></li>
+          <li><a href="/services/digital-marketing/">Paid Media</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h4>Locations</h4>
+        <ul>
+          <li><a href="/locations/">All Locations</a></li>
+          <li><a href="/locations/charleston-sc/">Charleston, SC</a></li>
+          <li><a href="/locations/charlotte-nc/">Charlotte, NC</a></li>
+          <li><a href="/locations/atlanta-ga/">Atlanta, GA</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span id="yr">2026</span> Strateqic. All rights reserved.</span>
+      <span><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
