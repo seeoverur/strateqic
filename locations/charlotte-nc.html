@@ -142,9 +142,11 @@
 <div class="cl-hero"><div class="container"><div class="cl-grid">
   <header class="cl-lead"><h1>Be the first business Charlotte's newcomers call</h1><p>A family that moved to Ballantyne last month has no favorite electrician, gym or accountant. They will find all three online. We put your company in that search and give people a good reason to choose it.</p></header>
   <section class="cl-ask" id="lead">
-    <form class="lead-form" data-lead-form data-endpoint="" data-city="Charlotte, NC" action="mailto:hello@strateqic.com" method="post" enctype="text/plain">
-<div class="hp" aria-hidden="true"><label>Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-<button class="back" type="button">Back</button><fieldset class="q" data-step="1"><legend>What do you need most?</legend><div class="picks"><label><input type="radio" name="need" value="More calls and leads" required><span>More calls and leads</span></label><label><input type="radio" name="need" value="A better website or brand" required><span>A better website or brand</span></label><label><input type="radio" name="need" value="Lower ad costs" required><span>Lower ad costs</span></label><label><input type="radio" name="need" value="Not sure, I need advice" required><span>Not sure, I need advice</span></label></div><button class="btn btn-sq next" type="button">Continue</button></fieldset><fieldset class="q" data-step="2"><legend>What is your monthly budget?</legend><div class="picks"><label><input type="radio" name="monthly_budget" value="Under $500 a month" required><span>Under $500 a month</span></label><label><input type="radio" name="monthly_budget" value="$500 to $1,500 a month" required><span>$500 to $1,500 a month</span></label><label><input type="radio" name="monthly_budget" value="$1,500 to $3,000 a month" required><span>$1,500 to $3,000 a month</span></label><label><input type="radio" name="monthly_budget" value="Over $3,000 a month" required><span>Over $3,000 a month</span></label><label><input type="radio" name="monthly_budget" value="Not sure yet" required><span>Not sure yet</span></label></div><button class="btn btn-sq next" type="button">Continue</button></fieldset><fieldset class="q" data-step="3"><legend>Where should we send our advice?</legend><div class="mb-3"><label for="f-name">Your name</label><input class="form-control" id="f-name" name="name" type="text" autocomplete="name" required></div><div class="mb-3"><label for="f-phone">Phone</label><input class="form-control" id="f-phone" name="phone" type="tel" autocomplete="tel" required></div><div class="mb-3"><label for="f-email">Email</label><input class="form-control" id="f-email" name="email" type="email" autocomplete="email" required></div><div class="mb-3"><label for="f-business">Company or website</label><input class="form-control" id="f-business" name="business" type="text" autocomplete="organization"></div></fieldset>
+    <form class="lead-form" data-lead-form data-city="Charlotte, NC" action="https://formsubmit.co/hello@strateqic.com" method="POST">
+<input type="hidden" name="_subject" value="New website lead: Charlotte, NC">
+<input type="hidden" name="_template" value="table">
+<div class="hp" aria-hidden="true"><label>Leave blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<button class="back" type="button">Back</button><fieldset class="q" data-step="1"><legend>What do you need most?</legend><div class="picks"><label><input type="radio" name="need" value="More calls and leads" required><span>More calls and leads</span></label><label><input type="radio" name="need" value="A better website or brand" required><span>A better website or brand</span></label><label><input type="radio" name="need" value="Lower ad costs" required><span>Lower ad costs</span></label><label><input type="radio" name="need" value="Not sure, I need advice" required><span>Not sure, I need advice</span></label></div><button class="btn btn-sq next" type="button">Continue</button></fieldset><fieldset class="q" data-step="2"><legend>What is your monthly budget?</legend><div class="picks"><label><input type="radio" name="monthly_budget" value="$400 a month, one service" required><span>$400 a month, one service</span></label><label><input type="radio" name="monthly_budget" value="$750 a month, full service" required><span>$750 a month, full service</span></label><label><input type="radio" name="monthly_budget" value="More than $750 a month" required><span>More than $750 a month</span></label><label><input type="radio" name="monthly_budget" value="Not sure yet" required><span>Not sure yet</span></label></div><button class="btn btn-sq next" type="button">Continue</button></fieldset><fieldset class="q" data-step="3"><legend>Where should we send our advice?</legend><div class="mb-3"><label for="f-name">Your name</label><input class="form-control" id="f-name" name="name" type="text" autocomplete="name" required></div><div class="mb-3"><label for="f-phone">Phone</label><input class="form-control" id="f-phone" name="phone" type="tel" autocomplete="tel" required></div><div class="mb-3"><label for="f-email">Email</label><input class="form-control" id="f-email" name="email" type="email" autocomplete="email" required></div><div class="mb-3"><label for="f-business">Company or website</label><input class="form-control" id="f-business" name="business" type="text" autocomplete="organization"></div></fieldset>
 <button class="btn btn-sq" type="submit">Get my recommendation</button>
 <p class="form-note">We will suggest where to start, at no charge.</p>
 <p class="form-status" role="status"></p>
@@ -213,33 +215,32 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script>
-/* LEAD FORM: paste your form service URL into data-endpoint="" on the <form> to receive leads directly.
-   While it is empty, the form opens the visitor's email app with their answers filled in. */
+/* LEAD FORM: sends to hello@strateqic.com through FormSubmit (formsubmit.co).
+   To change the inbox, edit the email address in the form's action. */
 document.querySelectorAll('[data-lead-form]').forEach(function (form) {
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
-    var data = new FormData(form), status = form.querySelector('.form-status'), city = form.dataset.city;
-    if (data.get('_gotcha')) return;
-    data.append('city_page', city);
-    data.append('_subject', 'New lead: ' + city);
-    if (form.dataset.endpoint) {
-      var btn = form.querySelector('[type=submit]');
-      btn.disabled = true;
-      try {
-        var res = await fetch(form.dataset.endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
-        if (!res.ok) throw new Error('send failed');
-        form.reset();
-        status.textContent = 'Got it. We will be in touch soon.';
-      } catch (err) {
-        status.textContent = 'That did not send. Please call (854) 240-2141 or email hello@strateqic.com.';
-      }
-      btn.disabled = false;
-    } else {
-      var lines = [];
-      data.forEach(function (v, k) { if (v && k.charAt(0) !== '_') lines.push(k.replace(/_/g, ' ') + ': ' + v); });
-      location.href = 'mailto:hello@strateqic.com?subject=' + encodeURIComponent('New lead: ' + city) + '&body=' + encodeURIComponent(lines.join('\n'));
-      status.textContent = 'Your email app should open with your answers filled in. Press send there to finish. If nothing opens, call (854) 240-2141.';
+    var status = form.querySelector('.form-status'), btn = form.querySelector('[type=submit]'), lead = {};
+    new FormData(form).forEach(function (v, k) { if (v) lead[k] = lead[k] ? lead[k] + ', ' + v : v; });
+    if (lead._honey) return;
+    lead.page = location.href;
+    btn.disabled = true;
+    status.textContent = 'Sending...';
+    try {
+      var res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(lead)
+      });
+      var reply = await res.json();
+      if (!res.ok || String(reply.success) !== 'true') throw new Error(reply.message);
+      form.reset();
+      status.textContent = 'Got it. We will be in touch soon.';
+    } catch (err) {
+      console.error('Lead form:', err.message);
+      status.textContent = 'That did not send. Please call (854) 240-2141 or email hello@strateqic.com.';
     }
+    btn.disabled = false;
   });
 });
 document.getElementById('yr').textContent = new Date().getFullYear();
